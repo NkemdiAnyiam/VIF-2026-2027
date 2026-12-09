@@ -81,6 +81,18 @@ export const companies = JSON.parse(`[
     "virtualTimes": "",
     "inPersonTimes": "All Day",
     "logoUrlCheckString": "https://drive.google.com/file/d/1I_mrVU7Irorlj1JW-cOVlDjn4QNPgW_D/view?usp=sharing"
+  },
+  {
+    "companyName": "Captiv Creative",
+    "focuses": "Animation, Graphic Design, Virtual Production, UI/UX, Interactive Media, Software Development, Production, Videography, Photography",
+    "positionTypes": [
+      "Interns",
+      "Volunteers"
+    ],
+    "website": "https://captivcreative.com/",
+    "virtualTimes": "All Day",
+    "inPersonTimes": "All Day",
+    "logoUrlCheckString": "https://drive.google.com/drive/folders/1zBjAiebnvRwaoOEYQ_PRref1sSKUXC3o?usp=sharing"
   }
 ]`);
 /**** GEN:E id="companies-csv" */
