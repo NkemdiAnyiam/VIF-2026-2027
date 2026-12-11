@@ -93,6 +93,19 @@ export const companies = JSON.parse(`[
     "virtualTimes": "All Day",
     "inPersonTimes": "All Day",
     "logoUrlCheckString": "https://drive.google.com/drive/folders/1zBjAiebnvRwaoOEYQ_PRref1sSKUXC3o?usp=sharing"
+  },
+  {
+    "companyName": "FB Society",
+    "focuses": "Graphic Design",
+    "positionTypes": [
+      "Interns",
+      "Full-time employees",
+      "Freelancers"
+    ],
+    "website": "https://www.fb-society.com/",
+    "virtualTimes": "10:00 - 10:30, 10:30 - 11:00, 11:00 - 11:30, 11:30 - 12:00",
+    "inPersonTimes": "All Day",
+    "logoUrlCheckString": "https://drive.google.com/file/d/1bn_CRb3q14_XdOCgx4XYDcIeMNV2bHnU/view?usp=sharing"
   }
 ]`);
 /**** GEN:E id="companies-csv" */
